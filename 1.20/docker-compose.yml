@@ -1,6 +1,0 @@
-services:
-  latest:
-    build:
-      context: .
-      target: latest
-    image: nethost/golang:1.20
